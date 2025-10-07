@@ -1,0 +1,61 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  carousel_slider: ^5.1.1
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.1
+  google_fonts: ^6.3.2
+  lottie: ^3.3.1
+  cached_network_image: ^3.4.1
+  animated_text_kit: ^4.3.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/background_project.jpg
+    - assets/project_logo.png
+    - assets/google_logo.png
+    - assets/completerepair.jpeg
+    - assets/generalservice.jpeg
+    - assets/sparechange.jpeg
+    - assets/Punctureassits.jpeg
+
+    - assets/animations/no_bookings.json 
+    - assets/animations/Checked.json
+    - assets/animations/download.json
+    - assets/animations/ready_to_go.json
+    - assets/animations/scanning.json
+
+    - assets/amazon.png
+    - assets/paytm.png
+    - assets/paypal.png
+    - assets/flipcart.png
+    - "assets/phone_pay.png"
+
+    - assets/i_images/i2.jpg
+    - assets/i_images/i7.jpg
+    - assets/i_images/i3.jpg
+    - assets/i_images/i4.jpg
+    - assets/i_images/i5.jpg
+    - assets/i_images/i6.jpg
+
+    - "assets/red_credit_card.jpg"
+    - "assets/blue_credit_card.jpg"
+    - "assets/black_credit_card.jpg"
+    
+    - assets/piston_asset.jpg
+
+    
